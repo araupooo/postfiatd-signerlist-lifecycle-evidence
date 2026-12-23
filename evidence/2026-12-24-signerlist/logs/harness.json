@@ -1,0 +1,1307 @@
+{
+  "cases": [
+    {
+      "actual": [
+        12,
+        83,
+        "S",
+        0,
+        0,
+        1,
+        8,
+        32,
+        65535,
+        2097120
+      ],
+      "case": "constants_and_types",
+      "expected": [
+        12,
+        83,
+        "S",
+        0,
+        0,
+        1,
+        8,
+        32,
+        65535,
+        2097120
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "ltSIGNER_LIST",
+        "S",
+        100,
+        0
+      ],
+      "case": "keylet_namespace_and_page",
+      "expected": [
+        "ltSIGNER_LIST",
+        "S",
+        100,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        8,
+        32,
+        32,
+        1
+      ],
+      "case": "max_signers_bounds",
+      "expected": [
+        8,
+        32,
+        32,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          "set"
+        ],
+        [
+          "tesSUCCESS",
+          "destroy"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ]
+      ],
+      "case": "determine_operation_matrix",
+      "expected": [
+        [
+          "tesSUCCESS",
+          "set"
+        ],
+        [
+          "tesSUCCESS",
+          "destroy"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          "unknown"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          []
+        ]
+      ],
+      "case": "deserialize_wrong_inner_name",
+      "expected": [
+        [
+          "temMALFORMED",
+          "unknown"
+        ],
+        [
+          "temMALFORMED",
+          []
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "set"
+      ],
+      "case": "preflight_empty_entries_array_set",
+      "expected": [
+        "temMALFORMED",
+        "set"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS"
+      ],
+      "case": "validate_count_bounds",
+      "expected": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER"
+      ],
+      "case": "validate_duplicate_before_weight_and_self",
+      "expected": [
+        "temBAD_SIGNER",
+        "temBAD_SIGNER",
+        "temBAD_SIGNER"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_WEIGHT",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_WEIGHT"
+      ],
+      "case": "validate_weight_zero_sorted_order",
+      "expected": [
+        "temBAD_WEIGHT",
+        "temBAD_SIGNER",
+        "tesSUCCESS",
+        "temBAD_WEIGHT"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "case": "validate_self_signer",
+      "expected": [
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "case": "validate_tag_expanded_gate",
+      "expected": [
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temBAD_SIGNER",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "temBAD_QUORUM",
+        "temBAD_QUORUM",
+        "tesSUCCESS",
+        "temBAD_QUORUM"
+      ],
+      "case": "validate_quorum_reachability",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_QUORUM",
+        "temBAD_QUORUM",
+        "tesSUCCESS",
+        "temBAD_QUORUM"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "validate_phantom_signer_no_existence_check",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          10,
+          20,
+          30
+        ],
+        [
+          30,
+          10,
+          20
+        ]
+      ],
+      "case": "sorted_storage_order",
+      "expected": [
+        [
+          10,
+          20,
+          30
+        ],
+        [
+          30,
+          10,
+          20
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        3,
+        10,
+        34
+      ],
+      "case": "owner_count_delta_modes",
+      "expected": [
+        1,
+        1,
+        3,
+        10,
+        34
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          -1,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -5,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          false
+        ]
+      ],
+      "case": "remove_from_ledger_owner_delta",
+      "expected": [
+        [
+          "tesSUCCESS",
+          -1,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -5,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          0,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          6,
+          true,
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          5,
+          false,
+          false
+        ]
+      ],
+      "case": "replace_create_reserve_equality",
+      "expected": [
+        [
+          "tesSUCCESS",
+          6,
+          true,
+          false
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          5,
+          false,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecINSUFFICIENT_RESERVE",
+          4,
+          false,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          5,
+          true,
+          true
+        ]
+      ],
+      "case": "replace_existing_removed_before_reserve_partial",
+      "expected": [
+        [
+          "tecINSUFFICIENT_RESERVE",
+          4,
+          false,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          5,
+          true,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          12,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          6,
+          true,
+          true
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          3,
+          false,
+          true
+        ]
+      ],
+      "case": "replace_legacy_owner_count_arithmetic",
+      "expected": [
+        [
+          "tesSUCCESS",
+          12,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          6,
+          true,
+          true
+        ],
+        [
+          "tecINSUFFICIENT_RESERVE",
+          3,
+          false,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          3,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          9,
+          true,
+          true
+        ]
+      ],
+      "case": "replace_mixed_flag_transition",
+      "expected": [
+        [
+          "tesSUCCESS",
+          3,
+          true,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          9,
+          true,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecDIR_FULL",
+          5,
+          true,
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          4,
+          true,
+          true
+        ]
+      ],
+      "case": "replace_dir_full_partial",
+      "expected": [
+        [
+          "tecDIR_FULL",
+          5,
+          true,
+          false
+        ],
+        [
+          "tecDIR_FULL",
+          4,
+          true,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tefBAD_LEDGER",
+          5,
+          false,
+          false
+        ],
+        [
+          "tefINTERNAL",
+          4,
+          false,
+          true
+        ]
+      ],
+      "case": "replace_remove_failure_and_missing_account",
+      "expected": [
+        [
+          "tefBAD_LEDGER",
+          5,
+          false,
+          false
+        ],
+        [
+          "tefINTERNAL",
+          4,
+          false,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          -5,
+          false
+        ]
+      ],
+      "case": "destroy_alternative_key_gate",
+      "expected": [
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ],
+        [
+          "tesSUCCESS",
+          -5,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          0,
+          false
+        ],
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          true
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          true
+        ]
+      ],
+      "case": "destroy_absent_list_and_dir_failure",
+      "expected": [
+        [
+          "tesSUCCESS",
+          0,
+          false
+        ],
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          false
+        ],
+        [
+          "tefBAD_LEDGER",
+          0,
+          true
+        ],
+        [
+          "tefINTERNAL",
+          0,
+          true
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {
+          "sfFlags": 65536,
+          "sfOwner": 100,
+          "sfSignerEntries": [
+            [
+              10,
+              1,
+              "tag"
+            ],
+            [
+              20,
+              2,
+              null
+            ]
+          ],
+          "sfSignerListID": 0,
+          "sfSignerQuorum": 2
+        },
+        {
+          "sfSignerEntries": [
+            [
+              10,
+              1,
+              null
+            ],
+            [
+              20,
+              2,
+              null
+            ]
+          ],
+          "sfSignerListID": 0,
+          "sfSignerQuorum": 2
+        }
+      ],
+      "case": "write_sle_fields_and_gates",
+      "expected": [
+        {
+          "sfFlags": 65536,
+          "sfOwner": 100,
+          "sfSignerEntries": [
+            [
+              10,
+              1,
+              "tag"
+            ],
+            [
+              20,
+              2,
+              null
+            ]
+          ],
+          "sfSignerListID": 0,
+          "sfSignerQuorum": 2
+        },
+        {
+          "sfSignerEntries": [
+            [
+              10,
+              1,
+              null
+            ],
+            [
+              20,
+              2,
+              null
+            ]
+          ],
+          "sfSignerListID": 0,
+          "sfSignerQuorum": 2
+        }
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temBAD_QUORUM",
+        "temINVALID",
+        "tesSUCCESS",
+        "tfUniversalMask",
+        "allow-any"
+      ],
+      "case": "generic_preflight_order_and_flags",
+      "expected": [
+        "temDISABLED",
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "temBAD_QUORUM",
+        "temINVALID",
+        "tesSUCCESS",
+        "tfUniversalMask",
+        "allow-any"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "Empty SigningPubKey.",
+        "Cannot both single- and multi-sign.",
+        "Invalid Signers array size.",
+        "Invalid Signers array size.",
+        "Invalid Signers array size.",
+        "tesSUCCESS",
+        "Cannot both single- and multi-sign.",
+        "Invalid signature."
+      ],
+      "case": "sttx_multisign_dispatch_and_bounds",
+      "expected": [
+        "Empty SigningPubKey.",
+        "Cannot both single- and multi-sign.",
+        "Invalid Signers array size.",
+        "Invalid Signers array size.",
+        "Invalid Signers array size.",
+        "tesSUCCESS",
+        "Cannot both single- and multi-sign.",
+        "Invalid signature."
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "Invalid multisigner.",
+        "Duplicate Signers not allowed.",
+        "Unsorted Signers array.",
+        "Duplicate Signers not allowed.",
+        "Invalid signature."
+      ],
+      "case": "sttx_multisign_self_duplicate_unsorted_zero",
+      "expected": [
+        "Invalid multisigner.",
+        "Duplicate Signers not allowed.",
+        "Unsorted Signers array.",
+        "Duplicate Signers not allowed.",
+        "Invalid signature."
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "Invalid signature.",
+        "tesSUCCESS",
+        "Duplicate Signers not allowed."
+      ],
+      "case": "sttx_multisign_signature_checked_in_order",
+      "expected": [
+        "Invalid signature.",
+        "tesSUCCESS",
+        "Duplicate Signers not allowed."
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tefNOT_MULTI_SIGNING",
+          0
+        ],
+        [
+          "temMALFORMED",
+          0
+        ]
+      ],
+      "case": "transactor_multisign_no_list_and_deserialize",
+      "expected": [
+        [
+          "tefNOT_MULTI_SIGNING",
+          0
+        ],
+        [
+          "temMALFORMED",
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tefBAD_QUORUM",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          6
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tefBAD_QUORUM",
+          2
+        ]
+      ],
+      "case": "transactor_multisign_quorum_arithmetic",
+      "expected": [
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tefBAD_QUORUM",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          6
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tefBAD_QUORUM",
+          2
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          1
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          3
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          6
+        ]
+      ],
+      "case": "transactor_multisign_unknown_signer_all_must_be_valid",
+      "expected": [
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          1
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          3
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          6
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          2
+        ],
+        "Duplicate Signers not allowed."
+      ],
+      "case": "transactor_multisign_duplicate_layer_contrast",
+      "expected": [
+        [
+          "tesSUCCESS",
+          2
+        ],
+        "Duplicate Signers not allowed."
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tefBAD_SIGNATURE",
+          2
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ]
+      ],
+      "case": "transactor_multisign_unsorted_walk",
+      "expected": [
+        [
+          "tefBAD_SIGNATURE",
+          2
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tefMASTER_DISABLED",
+          0
+        ]
+      ],
+      "case": "transactor_multisign_phantom_and_master",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tefMASTER_DISABLED",
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ]
+      ],
+      "case": "transactor_multisign_regular_key",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ],
+        [
+          "tefBAD_SIGNATURE",
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tefBAD_QUORUM",
+          0
+        ],
+        [
+          "tesSUCCESS",
+          1
+        ],
+        "Invalid Signers array size."
+      ],
+      "case": "transactor_multisign_empty_and_dry_run_spk",
+      "expected": [
+        [
+          "tefBAD_QUORUM",
+          0
+        ],
+        [
+          "tesSUCCESS",
+          1
+        ],
+        "Invalid Signers array size."
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "checkMultiSign",
+        "checkMultiSign",
+        "checkSingleSign",
+        "tesSUCCESS",
+        "checkMultiSign",
+        "tefBAD_AUTH"
+      ],
+      "case": "check_sign_dispatch",
+      "expected": [
+        "checkMultiSign",
+        "checkMultiSign",
+        "checkSingleSign",
+        "tesSUCCESS",
+        "checkMultiSign",
+        "tefBAD_AUTH"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tefMASTER_DISABLED",
+        "tesSUCCESS",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH_MASTER",
+        "tesSUCCESS",
+        "tefMASTER_DISABLED"
+      ],
+      "case": "single_sign_master_regular_fix_gate",
+      "expected": [
+        "tesSUCCESS",
+        "tefMASTER_DISABLED",
+        "tesSUCCESS",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH",
+        "tefBAD_AUTH_MASTER",
+        "tesSUCCESS",
+        "tefMASTER_DISABLED"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        10,
+        20,
+        40,
+        330
+      ],
+      "case": "base_fee_signer_count",
+      "expected": [
+        10,
+        20,
+        40,
+        330
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_REGKEY",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "regular_key_interaction",
+      "expected": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_REGKEY",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY",
+        "tesSUCCESS"
+      ],
+      "case": "disable_master_alternative_key",
+      "expected": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        false,
+        true,
+        1000
+      ],
+      "case": "account_delete_non_obligation",
+      "expected": [
+        true,
+        false,
+        true,
+        1000
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          "set"
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tesSUCCESS",
+          5,
+          true,
+          true
+        ],
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ]
+      ],
+      "case": "lifecycle_set_multisign_replace_destroy",
+      "expected": [
+        [
+          "tesSUCCESS",
+          "set"
+        ],
+        [
+          "tesSUCCESS",
+          3
+        ],
+        [
+          "tesSUCCESS",
+          5,
+          true,
+          true
+        ],
+        [
+          "tecNO_ALTERNATIVE_KEY",
+          0,
+          true
+        ],
+        [
+          "tesSUCCESS",
+          -1,
+          false
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        -299,
+        -295,
+        -289,
+        -282,
+        -281,
+        -277,
+        -276,
+        -273,
+        -272,
+        -271,
+        -270,
+        -196,
+        -195,
+        -192,
+        -188,
+        -186,
+        -185,
+        -184,
+        -183,
+        -96,
+        0,
+        121,
+        130,
+        142,
+        141,
+        151
+      ],
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -295,
+        -289,
+        -282,
+        -281,
+        -277,
+        -276,
+        -273,
+        -272,
+        -271,
+        -270,
+        -196,
+        -195,
+        -192,
+        -188,
+        -186,
+        -185,
+        -184,
+        -183,
+        -96,
+        0,
+        121,
+        130,
+        142,
+        141,
+        151
+      ],
+      "pass": true
+    },
+    {
+      "actual": "95303e0402fe1c5d5f438061474f909b916072d2a71cecc7d0c9f3acd17cc58d",
+      "case": "constants_canonical_sha256_full",
+      "expected": "95303e0402fe1c5d5f438061474f909b916072d2a71cecc7d0c9f3acd17cc58d",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "95303e0402fe1c5d5f438061474f909b916072d2a71cecc7d0c9f3acd17cc58d",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
